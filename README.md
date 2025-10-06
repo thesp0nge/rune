@@ -1,5 +1,7 @@
 # Rune ⚔️
 
+![Rune Logo](logo.png)
+
 Rune is a lightweight, rule-based static analysis security testing (SAST) tool
 designed to find security vulnerabilities in source code.
 
@@ -18,20 +20,21 @@ designed to find security vulnerabilities in source code.
 
 ### Installation & Usage
 
-1.  Clone the repository:
+1. Clone the repository:
 
     ```bash
     git clone [https://github.com/your-username/rune.git](https://github.com/your-username/rune.git)
     cd rune
     ```
 
-2.  Install dependencies:
+2. Install dependencies:
 
     ```bash
     pip install -r requirements.txt
     ```
 
-3.  Run a scan:
+3. Run a scan:
+
     ```bash
     python rune.py /path/to/your/project
     ```
